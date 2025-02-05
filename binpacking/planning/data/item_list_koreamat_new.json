@@ -1,0 +1,47 @@
+[
+    {
+        "partno": "0",
+        "name": "Box_A01",
+        "objshape": "cube",
+        "width": 8,
+        "height": 8,
+        "depth": 8,
+        "rotation_type": 1,
+        "priority": 1,
+        "updown": false,
+        "color": "#40A578",
+        "weight": 0,
+        "loadbear": 0,
+        "unit": "cm"
+    },
+    {
+        "partno": "1",
+        "name": "Box_A02",
+        "objshape": "cube",
+        "width": 16,
+        "height": 8,
+        "depth": 8,
+        "rotation_type": 1,
+        "priority": 1,
+        "updown": false,
+        "color": "#40A578",
+        "weight": 0,
+        "loadbear": 0,
+        "unit": "cm"
+    },
+    {
+        "partno": "2",
+        "name": "Box_A03",
+        "objshape": "cube",
+        "width": 16,
+        "height": 16,
+        "depth": 8,
+        "rotation_type": 1,
+        "priority": 1,
+        "updown": false,
+        "color": "#40A578",
+        "weight": 0,
+        "loadbear": 0,
+        "unit": "cm"
+    }
+]
