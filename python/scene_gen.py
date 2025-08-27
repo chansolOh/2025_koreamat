@@ -53,9 +53,9 @@ from omni.physx.scripts.physicsUtils import *
 import argparse
 parser = argparse.ArgumentParser()
 parser.add_argument("--scene_num", type=int, default = 1)
-parser.add_argument("--output_path", type=str, default = "/nas/Dataset/2025_Korea_Mat/ver1/pc1")
-parser.add_argument("--online_item_type_path", type=str, default = "/home/cubox/ochansol/isaac_code/python/2025koreamat/binpacking/planning/data/item_list_koreamat.json")
-parser.add_argument("--bin_path", type=str, default = "/home/cubox/ochansol/isaac_code/python/2025koreamat/binpacking/planning/data/bin_chansol_koreamat.json")
+parser.add_argument("--output_path", type=str, default = "/nas/Dataset/2025_Korea_Mat/ver3/pc1")
+parser.add_argument("--online_item_type_path", type=str, default = "/home/cubox/ochansol/isaac_code/python/binpacking/planning/data/Item_data/exhibition/koreamat2025.json")
+parser.add_argument("--bin_path", type=str, default = "/home/cubox/ochansol/isaac_code/python/binpacking/planning/data/Bin_data/koreamat2025.json")
 parser.add_argument("--this_dir", type=str, default ="/home/cubox/ochansol/isaac_code/python/2025koreamat")
 parser.add_argument("--random_num", type=int, default = 10)
 

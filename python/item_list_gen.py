@@ -6,8 +6,8 @@ import random
 
 
 
-root_path = "/nas/ochansol/isaac/sungjun/Box_model/USD/Korea_Mat"
-output_path = "/home/cubox/ochansol/isaac_code/python/2025koreamat/binpacking/planning/data"
+root_path = "/nas/ochansol/3d_model/2025_aw_box/USD"
+output_path = "/home/cubox/ochansol/isaac_code/python/binpacking/planning/data/Item_data/exhibition"
 box_name_list = [i for i in os.listdir(root_path) if i.split(".")[-1] == "usd"]
 # rand_idx = np.random.choice(len(box_name_list),np.random.randint(3,20),replace=False)
 # box_name_list = [box_name_list[i] for i in rand_idx]
@@ -34,21 +34,22 @@ for i, box_name in enumerate(box_name_list):
     # if split[0] + "_" + split[1] not in filting_list:
     #     print(split[0] + "_" + split[1])
     #     continue
-    box_item_list.append({
-        "partno":   str(i),
-        "name":     split[0]+"_"+split[1],
-        "objshape": "cube",
-        "width":    int(width),
-        "height":   int(height),
-        "depth":    int(depth),
-        "rotation_type": 1,#np.random.randint(2),
-        "priority": 1,
-        "updown":   False,
-        "color":    "#40A578",
-        "weight":   0,
-        "loadbear": 0,
-        "unit": "cm"
-    })
+    for i in range(4):
+        box_item_list.append({
+            "partno":   str(i),
+            "name":     split[0]+"_"+split[1],
+            "objshape": "cube",
+            "width":    int(width),
+            "height":   int(height),
+            "depth":    int(depth),
+            "rotation_type": 1,#np.random.randint(2),
+            "priority": 1,
+            "updown":   False,
+            "color":    "#40A578",
+            "weight":   0,
+            "loadbear": 0,
+            "unit": "cm"
+        })
 
-with open(os.path.join(output_path, "item_list_koreamat_new.json"), 'w') as f:
+with open(os.path.join(output_path, "koreamat2025.json"), 'w') as f:
     json.dump(box_item_list, f, indent=4)
